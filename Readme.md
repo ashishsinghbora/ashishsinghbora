@@ -114,12 +114,12 @@ Computer Science engineer specializing in **Linux systems, autonomous AI agents,
 <!-- PROFILE:START -->
 | Metric | Specification | Status |
 | :--- | :--- | :---: |
-| **Public Repositories** | Active open source repositories | `35` |
-| **Total Stars Earned** | Public repositories & ecosystem contributions | `★ 398` |
-| **Followers** | Technical peers & collaborators | `92` |
+| **Public Repositories** | Active open source repositories | `36` |
+| **Total Stars Earned** | Public repositories & ecosystem contributions | `★ 404` |
+| **Followers** | Technical peers & collaborators | `93` |
 | **Following** | Engineers, researchers & projects followed | `44` |
 | **Public Gists** | Standalone scripts, configs & benchmarks | `3` |
-| **Telemetry Status** | Last automated verification timestamp | `2026-12-21 (UTC)` |
+| **Telemetry Status** | Last automated verification timestamp | `2026-12-22 (UTC)` |
 <!-- PROFILE:END -->
 
 ---
@@ -129,14 +129,14 @@ Computer Science engineer specializing in **Linux systems, autonomous AI agents,
 <!-- AUTO:START -->
 | Repository | Description | Language | Stars | Last Pushed |
 | :--- | :--- | :---: | :---: | :---: |
+| **[Decentralized_App](https://github.com/ashishsinghbora/Decentralized_App)** | Mobile-first decentralized messaging app with DID identity, Matrix-compatible messaging, off... | `TypeScript` | ★ 15 | `2026-12-21` |
+| **[Project_Hub](https://github.com/ashishsinghbora/Project_Hub)** | SelfLearningML | `Python` | ★ 16 | `2026-12-21` |
+| **[EDA-Agent](https://github.com/ashishsinghbora/EDA-Agent)** | An industry-grade autonomous EDA & VLSI verification framework that automates the hardware w... | `Python` | ★ 16 | `2026-12-21` |
 | **[Flashcore](https://github.com/ashishsinghbora/Flashcore)** | FlashCore — Open-source, non-root Android utility to create bootable USB drives (Linux Hybri... | `Kotlin` | ★ 21 | `2026-12-11` |
 | **[Portfolio](https://github.com/ashishsinghbora/Portfolio)** | This is my portfolio website | `TypeScript` | ★ 15 | `2026-12-05` |
 | **[pricloudspace](https://github.com/ashishsinghbora/pricloudspace)** | — | `—` | ★ 16 | `2026-12-05` |
-| **[Void](https://github.com/ashishsinghbora/Void)** | VOID (Versatile On-device Intelligent Daemon)is an enterprise-grade, ultra-lightweight local... | `Python` | ★ 16 | `2026-12-05` |
-| **[ETS](https://github.com/ashishsinghbora/ETS)** | Encrypted Tiered Cloud Storage [ETS] Production-grade, lightweight, client-side encrypted ti... | `Shell` | ★ 16 | `2026-12-05` |
-| **[Samanvaya](https://github.com/ashishsinghbora/Samanvaya)** | Planetary image registration engine for lunar optical and NIR datasets under extreme shadow... | `Python` | ★ 17 | `2026-12-05` |
 
-> ⚡ *Automated live sync executed on `2026-12-21` via GitHub Actions.*
+> ⚡ *Automated live sync executed on `2026-12-22` via GitHub Actions.*
 <!-- AUTO:END -->
 
 ---
