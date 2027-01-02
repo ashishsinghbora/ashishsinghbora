@@ -117,9 +117,9 @@ Computer Science engineer specializing in **Linux systems, autonomous AI agents,
 | **Public Repositories** | Active open source repositories | `38` |
 | **Total Stars Earned** | Public repositories & ecosystem contributions | `★ 407` |
 | **Followers** | Technical peers & collaborators | `91` |
-| **Following** | Engineers, researchers & projects followed | `45` |
+| **Following** | Engineers, researchers & projects followed | `41` |
 | **Public Gists** | Standalone scripts, configs & benchmarks | `3` |
-| **Telemetry Status** | Last automated verification timestamp | `2027-01-01 (UTC)` |
+| **Telemetry Status** | Last automated verification timestamp | `2027-01-02 (UTC)` |
 <!-- PROFILE:END -->
 
 ---
@@ -136,7 +136,7 @@ Computer Science engineer specializing in **Linux systems, autonomous AI agents,
 | **[Project_Hub](https://github.com/ashishsinghbora/Project_Hub)** | SelfLearningML | `Python` | ★ 16 | `2026-12-21` |
 | **[EDA-Agent](https://github.com/ashishsinghbora/EDA-Agent)** | An industry-grade autonomous EDA & VLSI verification framework that automates the hardware w... | `Python` | ★ 16 | `2026-12-21` |
 
-> ⚡ *Automated live sync executed on `2027-01-01` via GitHub Actions.*
+> ⚡ *Automated live sync executed on `2027-01-02` via GitHub Actions.*
 <!-- AUTO:END -->
 
 ---
